@@ -183,3 +183,7 @@ in separate modules. Instrument IDs (`NSE:SYMBOL`) are stable.
   there instead of morphing.
 - `oxlint` reports advisory React-hooks warnings for intentional patterns, such as refs
   that feed the canvas loop. There are no errors.
+
+## License
+
+[MIT](LICENSE)
