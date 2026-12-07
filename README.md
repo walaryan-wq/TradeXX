@@ -10,7 +10,14 @@ fans, and a tightly packed stock-card matrix on the right.
 **It runs on simulated data only.** A visible `DEMO DATA` badge is always shown. The app
 has no market connection, and nothing on screen is a quote, recommendation, or signal.
 
+![Demo: the reveal animation followed by simulated live updates](docs/demo.gif)
+
+<details>
+<summary>Full-resolution screenshot (1920×1080)</summary>
+
 ![Desktop screenshot, 1920×1080](docs/screenshot-1920x1080.png)
+
+</details>
 
 ## Run
 
