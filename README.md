@@ -52,6 +52,12 @@ URL options give repeatable sessions and screenshots:
 `npm run screenshot` saves `docs/screenshot-1920x1080.png`. It needs the dev server to be
 running and Google Chrome to be installed.
 
+`npm run record-gif` records `docs/demo.gif`: a 10-second capture of a fresh page load
+(the reveal plus a few updates) at 960 px and 12 fps. It needs Google Chrome and `ffmpeg`.
+By default it records the deployed site; pass a URL to record another, for example
+`npm run record-gif -- http://localhost:5173/`. Set `CHROME` or `FFMPEG` if they are
+not in the default locations.
+
 ## What reference material was inspected
 
 The reel was opened in a browser. I paused the video (18.8 s, 1440×2560) and looked at
